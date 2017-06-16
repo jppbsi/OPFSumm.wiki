@@ -9,7 +9,7 @@ In this document, we explain how to use '''OPFsumm ''' for video summarization p
 
 = File format =
 
-Since '''OPFsumm''' employs unsupervised OPF, one is required to use OPF file format for unlabeled datasets, as follows:
+Since '''OPFsumm''' employs unsupervised OPF, one is required to use the OPF file format for unlabeled datasets, as follows:
 
 <source lang="c">
 <# of samples> <# of labels> <# of features> 
@@ -24,10 +24,7 @@ Since '''OPFsumm''' employs unsupervised OPF, one is required to use OPF file fo
 <n-1> <label> <feature 1 from element n-1> <feature 2 from element n-1> ... 
 </source>
 
-The first number of each line, <0>, <1>, ... <n-1>, is a sample
-identifier (for ''n'' samples in the dataset), which is used in the case
-of precomputed distances. However, the identifier must be specified
-anyway. Since we have no labels, we shall use label = 0 for all dataset samples, but we still need to use <# of labels> = 1 in the header.
+The first number of each line is a sample identifier (i.e., the frame number) numbered from 0 to ''n-1'', where ''n'' stands for the number of frames. Although we have no labels, we shall set the number of labels to 1 in the header, but we can use 0 in the second column of the further lines.
 
 Example: Suppose that you have a dataset with 5 samples, distributed
 into 1 class (unlabeled dataset). Each sample is represented by a feature
