@@ -88,6 +88,20 @@ Here is an example of the '''OPFsumm''' output file, where each line corresponds
 	887
 </source>
 
+= Toy Example = 
+
+Here, we will show how to run OPFSumm in an dataset, whose videos are represented as frame collection in a binary opf file.
+To simulate OPFSumm running into a video dataset, navigate to 'run-example' folder, and you will find it structured as follows:
+	/dataset	--> folder containing all video samples;
+	runOPFSumm.sh	--> basic script to batch execute OPFSumm on the dataset folder.
+
+Just open a terminal window (Unix systems) and run the command './runOPFSumm.sh 0.10 0.25 0 0 y y' *.
+
+* These parameters are test examples. You are free to adjust it if you need to.
+
+** Note that 'runOPFSumm.sh' receives all OPFSumm parameters, except the precomputed distance file (if you need it, please include a parameter call at the end of line 19).
+
+
 = References =
 <br>[1] J. P. Papa, A. X. Falcão, and Celso T. N. Suzuki. Supervised pattern classification based on optimum-path forest.  International Journal of Imaging Systems and Technology, 19(2):120-131, 2009.
 <br>[2] J. P. Papa, A. X. Falcão, V. H. C. Albuquerque and J. M. R. da Silva Tavares. Efficient supervised optimum-path forest classification for large datasets. Pattern Recognition, 45(1):512-520, 2012.
