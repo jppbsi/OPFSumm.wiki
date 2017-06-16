@@ -72,8 +72,9 @@ In order to use '''OPFsumm''', you need to set its initialization parameters, as
 
 The '''OPFsumm''' outputs the ''k'' value that minimized the cut in the graph, as well as the number of obtained keyframes and the OPF classifier stored in the file ''classifier.opf''. The keyframes selected from the video are also outputed in a ''.out'' file"
 
-Here is an example of OPFSumm output file:
+Here is an example of the '''OPFsumm''' output file, where each line corresponds to the number of the video frame selected by '''OPFsumm''' as a summary keyframe.
 
+<source lang="c">
 	25	
 	43	
 	69
@@ -85,8 +86,7 @@ Here is an example of OPFSumm output file:
 	790
 	803
 	887
-
-Note: Each line corresponds to the number od the video frame selected by OPFSumm as a summary keyframe.
+</source>
 
 = References =
 <br>[1] J. P. Papa, A. X. Falcão, and Celso T. N. Suzuki. Supervised pattern classification based on optimum-path forest.  International Journal of Imaging Systems and Technology, 19(2):120-131, 2009.
