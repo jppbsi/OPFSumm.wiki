@@ -90,7 +90,9 @@ Here is an example of the '''OPFsumm''' output file, where each line corresponds
 
 = Toy Example = 
 
-Here, we show how to run '''OPFsumm''' in a dataset, whose videos are represented as a frame collection in a binary opf file. In order to simulate '''OPFsumm''' over a video dataset, go to ''run-example'' folder, and you will find it structured as follows:
+Here, we show how to run '''OPFsumm''' in a dataset, whose videos are represented as a frame collection in a binary OPF file. Basically, for each video frame, you must extract features to compose each line of the OPF file. Notice the number of features must match the one provided in the header.
+
+In order to simulate '''OPFsumm''' over a video dataset, go to ''run-example'' folder, and you will find it structured as follows:
 
 <source lang="c">
 	/dataset	--> folder containing all video samples;
