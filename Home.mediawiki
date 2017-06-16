@@ -52,7 +52,7 @@ Notice the file must be binary with no blank spaces. This ASCII representation i
 	Makefile	: on Unix systems, it is used to build the library
 </source>
 
-= OPFSumm Usage =
+= Using OPFsumm =
 
 In order to use '''OPFsumm''', you need to set its initialization parameters, as follows:
 
