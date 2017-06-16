@@ -40,6 +40,55 @@ vector of size 4. Therefore, the OPF file format should looks like as follows:
 
 Notice the file must be binary with no blank spaces. This ASCII representation is just for the sake of explanation. You can use '''txt2opf''' tool available at LibOPF to convert a text file to a binary one.
 
+== Installation ==
+
+'''OPFsumm" source code is straightforward to be installed. You can just clone the repository and type ''make'' to build the library. 
+
+The main source code directories and files are organized as follows:
+	/bin		: it has the opfsumm executable.	
+	/include	: it contains OPF source code (.h files)
+	/src		: it contains both OPFSumm and OPF source codes (.c files)
+	/src/util	: it has auxiliary algorithms used in OPF and OPFSumm codes
+	Makefile	: on Unix systems, type 'make on terminal' do build 'opfsumm' program
+
+
+= OPFSumm Usage =
+
+In order to use '''OPFsumm''', 
+
+ you need to set its initialization parameters:
+
+	Usage: opfsumm [1][2][3][4][5][6][7][8][9]
+
+	[1]: Unlabeled dataset in the OPF file format; --> will be explained on previous topic (II);
+	[2]: Kmax (maximum degree for the k-nn graph); --> Commonly set in 5-50
+	[3]: Alpha (weights the temporal distance; in 0-1);
+	[4]: Subset size (in 0-1); --> example: size=0.2 means we will split the dataset into N small subsets of 20% of the original dataset size.
+	[5]: Plateau type (0=height; 1=area; 2=volume); --> Allows to remove maxima from the pdf based on height, area or
+volume criteria (default = 0 (height)).
+	[6]: Value of parameter (5) (in 0-1); --> default = 0.
+	[7]: Consider pre-processing step (y=yes; n=no);  --> Removes meaningless frames such as unique color frames.
+	[8]: Consider post-processing step (y=yes; n=no); --> Removes redundant keyframes from the summary
+	[9]: Precomputed distance file (*optional).
+
+* note: the OPFSumm outputs the k value that minimized the cut in the graph as well as the number of obtained keyframes and a classifier written in a file "classifier.opf". The keyframes selected from the video are also outputed in a ".out file"
+
+Here is an example of OPFSumm output file:
+
+	25	
+	43	
+	69
+	127
+	249
+	500
+	752
+	756
+	790
+	803
+	887
+
+Note: Each line corresponds to the number od the video frame selected by OPFSumm as a summary keyframe.
+
 = References =
 <br>[1] J. P. Papa, A. X. Falcão, and Celso T. N. Suzuki. Supervised pattern classification based on optimum-path forest.  International Journal of Imaging Systems and Technology, 19(2):120-131, 2009.
 <br>[2] J. P. Papa, A. X. Falcão, V. H. C. Albuquerque and J. M. R. da Silva Tavares. Efficient supervised optimum-path forest classification for large datasets. Pattern Recognition, 45(1):512-520, 2012.
