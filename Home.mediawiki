@@ -107,7 +107,7 @@ Note that ''runOPFSumm.sh'' receives all '''OPFsumm''' parameters, except the pr
 
 The methodology established to evaluate '''OPFsumm''' video summaries incorporates the well-known ''F''-measure as the main performance measure. Essentially, it is defined as follows:
 
-<math> f(x) = x^2\,</math>
+{{math|''f''(<var>x</var>) {{=}} <var>x</var><sup>2</sup>}}
 
 <source lang="c">
 	F-measure = 2 * (Precision * Recall) / (Precision + Recall)
