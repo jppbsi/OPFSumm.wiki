@@ -107,21 +107,23 @@ Note that ''runOPFSumm.sh'' receives all '''OPFsumm''' parameters, except the pr
 
 The methodology established to evaluate '''OPFsumm''' video summaries incorporates the well-known ''F''-measure as the main performance measure. Essentially, it is defined as follows:
 
-{{math|''f''(<var>x</var>) {{=}} <var>x</var><sup>2</sup>}}
-
 <source lang="c">
 	F-measure = 2 * (Precision * Recall) / (Precision + Recall)
 </source>
 
 == Open Video and Youtube ==
-To evaluate summaries on Open Video and/or Youtube databases, please consult http://www.recod.ic.unicamp.br/~jurandy/pub/summary/, where you can find all the f-measure source codes and batch scripts.
-After opening this link, download the file 'Summary.tar.gz' and decompress its files and folders. You will find something like this:
-	/Databases	--> it has all the videos from Open Video and Youtube
-	/Plots		--> it contains the graphical view from  f-measure summaries comparison.
-	/Results	--> it keeps the opf output files to be evaluated		
-	/Scripts	--> the main source code of f-measure and the batch scripts to evaluate the databases.	
+To evaluate summaries on Open Video and/or Youtube databases, please consult http://www.recod.ic.unicamp.br/~jurandy/pub/summary/, where you can find all the ''F''-measure source codes and batch scripts.
 
-To run the evaluation, just copy the opf output files into folder 'Results', open the terminal (Unix systems) and run the command './maketable'. It will simply evaluate the generated summaries against human summaries (Ground truth of Open Video and Youtube) through CUS methodology (you can find more details about it here: https://sites.google.com/site/vsummsite/documentation)
+After opening the link, download the file ''Summary.tar.gz'' and decompress its files and folders. You will find something like this:
+
+<source lang="c">
+	/Databases	--> it has all the videos from Open Video and Youtube
+	/Plots		--> it contains the graphical view from ''F''-measure summaries comparison.
+	/Results	--> it keeps the OPF output files to be evaluated		
+	/Scripts	--> the main source code of ''F''-measure and the batch scripts to evaluate the databases.	
+</source>
+
+To run the evaluation step, just copy the OPF output files after running '''OPFsumm''' into the folder ''Results'', and run the command ''./maketable''. It will simply evaluate the generated summaries against human summaries (Ground truth of Open Video and Youtube) through CUS methodology (you can find more details about it here: https://sites.google.com/site/vsummsite/documentation)
 
 
 = References =
