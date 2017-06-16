@@ -40,11 +40,9 @@ vector of size 4. Therefore, the OPF file format should looks like as follows:
 
 Notice the file must be binary with no blank spaces. This ASCII representation is just for the sake of explanation. You can use '''txt2opf''' tool available at LibOPF to convert a text file to a binary one.
 
-== Installation ==
+= Installation =
 
-'''OPFsumm" source code is straightforward to be installed. You can just clone the repository and type ''make'' to build the library. 
-
-The main source code directories and files are organized as follows:
+'''OPFsumm''' source code is straightforward to be installed. You can just clone the repository and type ''make'' to build the library. The main source code directories and files are organized as follows:
 	/bin		: it has the opfsumm executable.	
 	/include	: it contains OPF source code (.h files)
 	/src		: it contains both OPFSumm and OPF source codes (.c files)
