@@ -97,12 +97,9 @@ Here, we show how to run '''OPFsumm''' in a dataset, whose videos are represente
 	runOPFSumm.sh	--> basic script to run '''OPFsumm''' on the dataset folder.
 </source>
 
-Just open a terminal window (Unix systems) and run the command ''./runOPFSumm.sh 0.10 0.25 0 0 y y'' *.
+Now, you can run the command ''./runOPFSumm.sh 0.10 0.25 0 0 y y'' to execute '''OPFsumm'''. Notice these parameters are just for explanation purposes. You are free to adjust it wherever you need.
 
-* These parameters are test examples. You are free to adjust it if you need to.
-
-** Note that 'runOPFSumm.sh' receives all OPFSumm parameters, except the precomputed distance file (if you need it, please include a parameter call at the end of line 19).
-
+Note that ''runOPFSumm.sh'' receives all '''OPFsumm''' parameters, except the precomputed distance file (if you need it, please include a parameter call at the end of line 19 of the aforementioned shell script file).
 
 = References =
 <br>[1] J. P. Papa, A. X. Falcão, and Celso T. N. Suzuki. Supervised pattern classification based on optimum-path forest.  International Journal of Imaging Systems and Technology, 19(2):120-131, 2009.
