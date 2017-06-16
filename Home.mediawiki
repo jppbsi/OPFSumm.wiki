@@ -70,7 +70,7 @@ In order to use '''OPFsumm''', you need to set its initialization parameters, as
 	[9]: Precomputed distance file (*optional);
 </source>
 
-The OPFSumm outputs the ''k'' value that minimized the cut in the graph, as well as the number of obtained keyframes and the OPF classifier stored in the file ''classifier.opf''. The keyframes selected from the video are also outputed in a ''.out'' file"
+The '''OPFsumm''' outputs the ''k'' value that minimized the cut in the graph, as well as the number of obtained keyframes and the OPF classifier stored in the file ''classifier.opf''. The keyframes selected from the video are also outputed in a ''.out'' file"
 
 Here is an example of OPFSumm output file:
 
