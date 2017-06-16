@@ -1,15 +1,15 @@
-Welcome! This homepage describes the source code for the implementation of '''OPFsumm'''.
+Welcome! This homepage describes the source code for the implementation of '''OPFSumm'''.
 
 = Introduction =
-'''OPFsumm ''' is a video summarization approach based on the Optimum-Path Forest (OPF) classifier [1,2]. Basically, it aims at automatic generating static summaries from video sequences. The first work that employed OPF for static video summarization used the prototypes selected by the OPF clustering algorithm [3] as the keyframes to compose the video summary [4]. Later on, the supervised OPF was used for automatic genre classification in videos, achieving promising results [5]. Castelo-Fernández and Calderón-Ruiz also proposed an OPF-based approach for video summarization, in which scenes, shots and frames are identified at different levels of clustering processes [6].
+'''OPFSumm ''' is a video summarization approach based on the Optimum-Path Forest (OPF) classifier [1,2]. Basically, it aims at automatic generating static summaries from video sequences. The first work that employed OPF for static video summarization used the prototypes selected by the OPF clustering algorithm [3] as the keyframes to compose the video summary [4]. Later on, the supervised OPF was used for automatic genre classification in videos, achieving promising results [5]. Castelo-Fernández and Calderón-Ruiz also proposed an OPF-based approach for video summarization, in which scenes, shots and frames are identified at different levels of clustering processes [6].
 
 In 2016, Martins et al. [7] proposed a new OPF-based video summarization approach that makes use of temporal information to improve the quality of the video summaries. In short, the main idea remains using the prototypes as the keyframes, but now we can split the video into different frame sets respecting their temporal information. Then, we can apply OPF clustering on each set and obtain a summary of that specific part of the video. Finally, we can merge all partial summaries (chronological order) to obtain the final summary. 
 
-In this document, we explain how to use '''OPFsumm ''' for video summarization purposes. However, if you are looking for more information about the OPF classifier, please consult http://www.ic.unicamp.br/~afalcao/libopf or the [LibOPF](https://github.com/jppbsi/LibOPF) Github homepage.
+In this document, we explain how to use '''OPFSumm ''' for video summarization purposes. However, if you are looking for more information about the OPF classifier, please consult http://www.ic.unicamp.br/~afalcao/libopf or the [LibOPF](https://github.com/jppbsi/LibOPF) Github homepage.
 
 = File format =
 
-Since '''OPFsumm''' employs unsupervised OPF, one is required to use the OPF file format for unlabeled datasets, as follows:
+Since '''OPFSumm''' employs unsupervised OPF, one is required to use the OPF file format for unlabeled datasets, as follows:
 
 <source lang="c">
 <# of samples> <# of labels> <# of features> 
@@ -42,7 +42,7 @@ Notice the file must be binary with no blank spaces. This ASCII representation i
 
 = Installation =
 
-'''OPFsumm''' source code is straightforward to be installed. You can just clone the repository and type ''make'' to build the library. The main source code directories and files are organized as follows:
+'''OPFSumm''' source code is straightforward to be installed. You can just clone the repository and type ''make'' to build the library. The main source code directories and files are organized as follows:
 
 <source lang="c">
 	/bin		: it has the opfsumm executable.	
@@ -52,9 +52,9 @@ Notice the file must be binary with no blank spaces. This ASCII representation i
 	Makefile	: on Unix systems, it is used to build the library
 </source>
 
-= Using OPFsumm =
+= Using OPFSumm =
 
-In order to use '''OPFsumm''', you need to set its initialization parameters, as follows:
+In order to use '''OPFSumm''', you need to set its initialization parameters, as follows:
 
 <source lang="c">
 	Usage: opfsumm [1][2][3][4][5][6][7][8][9]
@@ -70,9 +70,9 @@ In order to use '''OPFsumm''', you need to set its initialization parameters, as
 	[9]: Precomputed distance file (*optional);
 </source>
 
-The '''OPFsumm''' outputs the ''k'' value that minimized the cut in the graph, as well as the number of obtained keyframes and the OPF classifier stored in the file ''classifier.opf''. The keyframes selected from the video are also outputed in a ''.out'' file"
+The '''OPFSumm''' outputs the ''k'' value that minimized the cut in the graph, as well as the number of obtained keyframes and the OPF classifier stored in the file ''classifier.opf''. The keyframes selected from the video are also outputed in a ''.out'' file"
 
-Here is an example of the '''OPFsumm''' output file, where each line corresponds to the number of the video frame selected by '''OPFsumm''' as a summary keyframe.
+Here is an example of the '''OPFSumm''' output file, where each line corresponds to the number of the video frame selected by '''OPFSumm''' as a summary keyframe.
 
 <source lang="c">
 	25	
@@ -90,22 +90,22 @@ Here is an example of the '''OPFsumm''' output file, where each line corresponds
 
 = Toy Example = 
 
-Here, we show how to run '''OPFsumm''' in a dataset, whose videos are represented as a frame collection in a binary OPF file. Basically, for each video frame, you must extract features to compose each line of the OPF file. Notice the number of features must match the one provided in the header.
+Here, we show how to run '''OPFSumm''' in a dataset, whose videos are represented as a frame collection in a binary OPF file. Basically, for each video frame, you must extract features to compose each line of the OPF file. Notice the number of features must match the one provided in the header.
 
-In order to simulate '''OPFsumm''' over a video dataset, go to ''run-example'' folder, and you will find it structured as follows:
+In order to simulate '''OPFSumm''' over a video dataset, go to ''run-example'' folder, and you will find it structured as follows:
 
 <source lang="c">
 	/dataset	--> folder containing all video samples;
-	runOPFSumm.sh	--> basic script to run '''OPFsumm''' on the dataset folder.
+	runOPFSumm.sh	--> basic script to run '''OPFSumm''' on the dataset folder.
 </source>
 
 Now, you can run the command ''./runOPFSumm.sh 0.10 0.25 0 0 y y'' to execute '''OPFsumm'''. Notice these parameters are just for explanation purposes. You are free to adjust it whenever you need.
 
-Note that ''runOPFSumm.sh'' receives all '''OPFsumm''' parameters, except the precomputed distance file (if you need it, please include a parameter call at the end of line 19 of the aforementioned shell script file).
+Note that ''runOPFSumm.sh'' receives all '''OPFSumm''' parameters, except the precomputed distance file (if you need it, please include a parameter call at the end of line 19 of the aforementioned shell script file).
 
 = Evaluation =
 
-The methodology established to evaluate '''OPFsumm''' video summaries incorporates the well-known ''F''-measure as the main performance measure. Essentially, it is defined as follows:
+The methodology established to evaluate '''OPFSumm''' video summaries incorporates the well-known ''F''-measure as the main performance measure. Essentially, it is defined as follows:
 
 <source lang="c">
 	F-measure = 2 * (Precision * Recall) / (Precision + Recall)
@@ -123,7 +123,7 @@ After opening the link, download the file ''Summary.tar.gz'' and decompress its 
 	/Scripts	--> the main source code of ''F''-measure and the batch scripts to evaluate the databases.	
 </source>
 
-To run the evaluation step, just copy the OPF output files after running '''OPFsumm''' into the folder ''Results'', and run the command ''/Scripts/maketable''. It will simply evaluate the generated summaries against human summaries (ground-truth of Open Video and Youtube datasets) through CUS (Comparison of User Summaries) methodology (you can find more details about it here: https://sites.google.com/site/vsummsite/documentation).
+To run the evaluation step, just copy the OPF output files after running '''OPFSumm''' into the folder ''Results'', and run the command ''/Scripts/maketable''. It will simply evaluate the generated summaries against human summaries (ground-truth of Open Video and Youtube datasets) through CUS (Comparison of User Summaries) methodology (you can find more details about it here: https://sites.google.com/site/vsummsite/documentation).
 
 == SumMe ==
 To evaluate summaries on SumMe video database, you can use the source code from ''evaluation/SumMe'' folder, which has the following structure:
@@ -132,7 +132,7 @@ To evaluate summaries on SumMe video database, you can use the source code from 
 	/GT				--> ground-truth of SumMe videos
 	/python				--> ''F''-measure evaluation codes
 	/summary			--> summaries evaluated are stored here
-	car_over_camera.gch.dat.out	--> an example of '''OPFsumm''' output file (static summary)
+	car_over_camera.gch.dat.out	--> an example of '''OPFSumm''' output file (static summary)
 	runEval.sh			--> script to batch evaluation
 </source>
 
