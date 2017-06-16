@@ -25,9 +25,9 @@ Since '''OPFsumm''' employs unsupervised OPF, one is required to use OPF file fo
 </source>
 
 The first number of each line, <0>, <1>, ... <n-1>, is a sample
-identifier (for n samples in the dataset), which is used in the case
+identifier (for ''n'' samples in the dataset), which is used in the case
 of precomputed distances. However, the identifier must be specified
-anyway. Since we have no labels. we shall use label = 0 for all dataset samples.
+anyway. Since we have no labels, we shall use label = 0 for all dataset samples, but we still need to use <# of labels> = 1 in the header.
 
 Example: Suppose that you have a dataset with 5 samples, distributed
 into 1 class (unlabeled dataset). Each sample is represented by a feature
