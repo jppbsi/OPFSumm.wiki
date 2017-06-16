@@ -1,6 +1,6 @@
 Welcome! This homepage describes the source code for the implementation of **OPFsumm**, which is a video summarization approach based on the Optimum-Path Forest (OPF) classifier [1,2].
 
-1. Introduction
+# Introduction
 OPFsumm is a video summarization approach based on the Optimum-Path Forest classifier. Basically, it aims at automatic generating static summaries from video sequences. Roughly
 
 In this document we try to simply explanate how to make use of such algorithm. However, if you are looking for more detailed explanations about OPF classifier (OPFSumm basis), please consult http://www.ic.unicamp.br/~afalcao/LibOPF.
