@@ -43,12 +43,14 @@ Notice the file must be binary with no blank spaces. This ASCII representation i
 = Installation =
 
 '''OPFsumm''' source code is straightforward to be installed. You can just clone the repository and type ''make'' to build the library. The main source code directories and files are organized as follows:
+
+<source lang="c">
 	/bin		: it has the opfsumm executable.	
 	/include	: it contains OPF source code (.h files)
 	/src		: it contains both OPFSumm and OPF source codes (.c files)
 	/src/util	: it has auxiliary algorithms used in OPF and OPFSumm codes
-	Makefile	: on Unix systems, type 'make on terminal' do build 'opfsumm' program
-
+	Makefile	: on Unix systems, type ''make'' on terminal do build ''opfsumm'' program
+</source>
 
 = OPFSumm Usage =
 
