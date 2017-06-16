@@ -38,8 +38,8 @@ vector of size 4. Therefore, the OPF file format should looks like as follows:
 	4	0	0.79	0.04	0.09	0.25
 </source>
 
-Comment #1: Note that, the file must be binary with no blank
-spaces. This ASCII representation is just for illustration.
+Some comments:
+<li> The file must be binary with no blank spaces. This ASCII representation is just for sake of explanation. You can use '''txt2opf''' tool available at LibOPF.</li>
 
 Comment #2: The first line of the file, 5 1 4, contains, respectively,
 the dataset size, the number of labels (classes) and the number of
