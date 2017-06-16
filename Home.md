@@ -7,6 +7,58 @@ In 2016, Martins et al. [7] proposed a new OPF-based video summarization approac
 
 In this document, we explain how to use **OPFsumm** for video summarization purposes. However, if you are looking for more information about the OPF classifier, please consult http://www.ic.unicamp.br/~afalcao/libopf or the [LibOPF](https://github.com/jppbsi/LibOPF) Github homepage.
 
+# File format
+
+Since **OPFsumm** employs unsupervised OPF, one is required to use OPF file format for unlabeled datasets, as follows:
+
+<source lang="c">	
+<# of samples> <# of labels> <# of features> 
+<0> <label> <feature 1 from element 0> <feature 2 from element 0> ...
+<1> <label> <feature 1 from element 1> <feature 2 from element 1> ...
+.
+.
+<i> <label> <feature 1 from element i> <feature 2 from element i> ...
+<i+1> <label> <feature 1 from element i+1> <feature 2 from element i+1> ...
+.
+.
+<n-1> <label> <feature 1 from element n-1> <feature 2 from element n-1> ... 
+</source>
+
+The first number of each line, <0>, <1>, ... <n-1>, is a sample
+identifier (for n samples in the dataset), which is used in the case
+of precomputed distances. However, the identifier must be specified
+anyway. Since we have no labels. we shall use label = 0 for all dataset samples.
+
+Example: Suppose that you have a dataset with 5 samples, distributed
+into 1 class (unlabeled dataset). Each sample is represented by a feature
+vector of size 4. So, the OPF file format should look like as below:
+
+	5	1	4
+	0	0	0.21	0.45	0.40	0.13
+	1	0	0.22	0.43	0.36	0.10
+	2	0	0.67	1.12	0.43	0.11
+	3	0	0.60	1.11	0.97	0.56
+	4	0	0.79	0.04	0.09	0.25
+
+Comment #1: Note that, the file must be binary with no blank
+spaces. This ASCII representation is just for illustration.
+
+Comment #2: The first line of the file, 5 1 4, contains, respectively,
+the dataset size, the number of labels (classes) and the number of
+features in the feature vectors. The remaining lines contain the
+sample identifier (integer from 0 to n-1, in which n is the dataset
+size), its label and the feature values for each sample.
+
+Comment #3: The values corresponding to <# of samples> must be the VIDEO FRAME NUMBER.
+
+Comment #4: To correctly generate a dataset opf file, you must use 'txt2opf' in order to convert the formated text file (ASCII) to binary opf file.
+	Usage: txt2opf [1][2]
+
+	[1]: input OPF file name in the ASCII format
+	[2]: output OPF file name in the binary format
+
+
+
 **References**
 <br>[1] J. P. Papa, A. X. Falcão, and Celso T. N. Suzuki. Supervised pattern classification based on optimum-path forest.  International Journal of Imaging Systems and Technology, 19(2):120-131, 2009.
 <br>[2] J. P. Papa, A. X. Falcão, V. H. C. Albuquerque and J. M. R. da Silva Tavares. Efficient supervised optimum-path forest classification for large datasets. Pattern Recognition, 45(1):512-520, 2012.
