@@ -63,7 +63,7 @@ In order to use '''OPFsumm''', you need to set its initialization parameters, as
 	[2]: Kmax (maximum degree for the k-nn graph); --> Commonly set in [5-50]
 	[3]: Alpha (it weights the temporal distance)  --> Used in the interval [0-1]
 	[4]: Subset size in the interval [0-1]; --> Example: size = 0.2 means we will split the dataset into ''N'' small subsets of 20% of the original dataset size.
-	[5]: Plateau type (0=height; 1=area; 2=volume); --> Allows to remove maxima from the pdf based on height, area or volume criteria (default = 0 (height)).
+	[5]: Plateau type (0=height; 1=area; 2=volume); --> Allows to remove maxima from the pdf based on height, area or volume criteria (default = 0 (height).
 	[6]: Value of parameter [5] (in 0-1); --> default = 0.
 	[7]: Consider the pre-processing step (y=yes; n=no);  --> Removes meaningless frames such as unique color frames.
 	[8]: Consider the post-processing step (y=yes; n=no); --> Removes redundant keyframes from the summary
