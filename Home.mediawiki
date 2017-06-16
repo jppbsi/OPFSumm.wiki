@@ -123,8 +123,20 @@ After opening the link, download the file ''Summary.tar.gz'' and decompress its 
 	/Scripts	--> the main source code of ''F''-measure and the batch scripts to evaluate the databases.	
 </source>
 
-To run the evaluation step, just copy the OPF output files after running '''OPFsumm''' into the folder ''Results'', and run the command ''/Scripts/maketable''. It will simply evaluate the generated summaries against human summaries (ground-truth of Open Video and Youtube datasets) through CUS (Comparison of Summaries) methodology (you can find more details about it here: https://sites.google.com/site/vsummsite/documentation)
+To run the evaluation step, just copy the OPF output files after running '''OPFsumm''' into the folder ''Results'', and run the command ''/Scripts/maketable''. It will simply evaluate the generated summaries against human summaries (ground-truth of Open Video and Youtube datasets) through CUS (Comparison of User Summaries) methodology (you can find more details about it here: https://sites.google.com/site/vsummsite/documentation).
 
+== SumMe ==
+To evaluate summaries on SumMe video database, you can use the source code from ''evaluation/SumMe'' folder, which has the following structure:
+
+<source lang="c">
+	/GT				--> ground-truth of SumMe videos
+	/python				--> ''F''-measure evaluation codes
+	/summary			--> summaries evaluated are stored here
+	car_over_camera.gch.dat.out	--> an example of '''OPFsumm''' output file (static summary)
+	runEval.sh			--> script to batch evaluation
+</source>
+
+Now, go to ''evaluation'' folder and run the command ''./runEval.sh''. Inside the script, all the initialization parameters were set for keyframe evaluation (parameters ''-k'' and ''.key'').
 
 = References =
 <br>[1] J. P. Papa, A. X. Falcão, and Celso T. N. Suzuki. Supervised pattern classification based on optimum-path forest.  International Journal of Imaging Systems and Technology, 19(2):120-131, 2009.
