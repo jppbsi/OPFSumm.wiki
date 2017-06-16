@@ -138,6 +138,10 @@ To evaluate summaries on SumMe video database, you can use the source code from 
 
 Now, go to ''evaluation'' folder and run the command ''./runEval.sh''. Inside the script, all the initialization parameters were set for keyframe evaluation (parameters ''-k'' and ''.key'').
 
+For a more detailed explanation about the SumMe benchmark, please refer to the following homepages:
+<li>https://www.vision.ee.ethz.ch/~gyglim/vsum/index.php</li>
+<li>https://www.vision.ee.ethz.ch/~gyglim/vsum/index.php#benchmark</li>
+
 = References =
 <br>[1] J. P. Papa, A. X. Falcão, and Celso T. N. Suzuki. Supervised pattern classification based on optimum-path forest.  International Journal of Imaging Systems and Technology, 19(2):120-131, 2009.
 <br>[2] J. P. Papa, A. X. Falcão, V. H. C. Albuquerque and J. M. R. da Silva Tavares. Efficient supervised optimum-path forest classification for large datasets. Pattern Recognition, 45(1):512-520, 2012.
