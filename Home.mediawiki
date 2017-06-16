@@ -90,12 +90,14 @@ Here is an example of the '''OPFsumm''' output file, where each line corresponds
 
 = Toy Example = 
 
-Here, we will show how to run OPFSumm in an dataset, whose videos are represented as frame collection in a binary opf file.
-To simulate OPFSumm running into a video dataset, navigate to 'run-example' folder, and you will find it structured as follows:
-	/dataset	--> folder containing all video samples;
-	runOPFSumm.sh	--> basic script to batch execute OPFSumm on the dataset folder.
+Here, we show how to run '''OPFsumm''' in a dataset, whose videos are represented as a frame collection in a binary opf file. In order to simulate '''OPFsumm''' over a video dataset, go to ''run-example'' folder, and you will find it structured as follows:
 
-Just open a terminal window (Unix systems) and run the command './runOPFSumm.sh 0.10 0.25 0 0 y y' *.
+<source lang="c">
+	/dataset	--> folder containing all video samples;
+	runOPFSumm.sh	--> basic script to run '''OPFsumm''' on the dataset folder.
+</source>
+
+Just open a terminal window (Unix systems) and run the command ''./runOPFSumm.sh 0.10 0.25 0 0 y y'' *.
 
 * These parameters are test examples. You are free to adjust it if you need to.
 
