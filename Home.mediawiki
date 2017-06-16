@@ -46,7 +46,7 @@ Notice the file must be binary with no blank spaces. This ASCII representation i
 
 <source lang="c">
 	/bin		: it has the opfsumm executable.	
-	/include	: it contains OPF source code (.h files)
+	/include	: it contains both OPFSumm and OPF source codes (.h files)
 	/src		: it contains both OPFSumm and OPF source codes (.c files)
 	/src/util	: it has auxiliary algorithms used in OPF and OPFSumm codes
 	Makefile	: on Unix systems, it is used to build the library
