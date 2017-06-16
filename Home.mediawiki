@@ -97,7 +97,7 @@ Here, we show how to run '''OPFsumm''' in a dataset, whose videos are represente
 	runOPFSumm.sh	--> basic script to run '''OPFsumm''' on the dataset folder.
 </source>
 
-Now, you can run the command ''./runOPFSumm.sh 0.10 0.25 0 0 y y'' to execute '''OPFsumm'''. Notice these parameters are just for explanation purposes. You are free to adjust it wherever you need.
+Now, you can run the command ''./runOPFSumm.sh 0.10 0.25 0 0 y y'' to execute '''OPFsumm'''. Notice these parameters are just for explanation purposes. You are free to adjust it whenever you need.
 
 Note that ''runOPFSumm.sh'' receives all '''OPFsumm''' parameters, except the precomputed distance file (if you need it, please include a parameter call at the end of line 19 of the aforementioned shell script file).
 
