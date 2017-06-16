@@ -40,7 +40,7 @@ vector of size 4. Therefore, the OPF file format should looks like as follows:
 
 Notice the file must be binary with no blank spaces. This ASCII representation is just for the sake of explanation. You can use '''txt2opf''' tool available at LibOPF to convert a text file to a binary one.
 
-**References**
+= References =
 <br>[1] J. P. Papa, A. X. Falcão, and Celso T. N. Suzuki. Supervised pattern classification based on optimum-path forest.  International Journal of Imaging Systems and Technology, 19(2):120-131, 2009.
 <br>[2] J. P. Papa, A. X. Falcão, V. H. C. Albuquerque and J. M. R. da Silva Tavares. Efficient supervised optimum-path forest classification for large datasets. Pattern Recognition, 45(1):512-520, 2012.
 <br>[3] L.M. Rocha, F.A.M. Cappabianco, and A.X. Falcão.  Data clustering as an optimum-path forest problem with applications in image analysis. International Journal of Imaging Systems and Technology, 19(2):50-68, 2009.
