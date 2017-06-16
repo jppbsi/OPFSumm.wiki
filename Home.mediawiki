@@ -11,6 +11,7 @@ In this document, we explain how to use **OPFsumm** for video summarization purp
 
 Since **OPFsumm** employs unsupervised OPF, one is required to use OPF file format for unlabeled datasets, as follows:
 
+<source lang="c">
 <# of samples> <# of labels> <# of features> 
 <0> <label> <feature 1 from element 0> <feature 2 from element 0> ...
 <1> <label> <feature 1 from element 1> <feature 2 from element 1> ...
@@ -21,6 +22,7 @@ Since **OPFsumm** employs unsupervised OPF, one is required to use OPF file form
 .
 .
 <n-1> <label> <feature 1 from element n-1> <feature 2 from element n-1> ... 
+</source>
 
 The first number of each line, <0>, <1>, ... <n-1>, is a sample
 identifier (for n samples in the dataset), which is used in the case
